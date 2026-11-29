@@ -4,62 +4,141 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>永江賢司との対話</title>
-<meta name="description" content="事業のこと、人生のこと。横浜駅近くのバーで、肩の力を抜いて話しましょう。">
-<meta name="robots" content="noindex">
-<meta name="theme-color" content="#0a0a0a">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400&family=Inter:wght@300;400;600;700&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+<meta name="description" content="事業と人生の大きな決断を前にした方のための、一対一の対話。ご紹介を通じてお受けしています。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;500&family=Noto+Sans+JP:wght@300;400;500&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
 <style>
+:root{--ink:#141414;--sub:#6b6b6b;--line:#e4e1dc;--bg:#faf9f7}
 *{box-sizing:border-box;margin:0;padding:0}
-body{background:#0a0a0a;color:#f2f2f2;font-family:Inter,"Noto Sans JP",sans-serif;line-height:1.9;-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration:none}
-.w{max-width:760px;margin:0 auto;padding:0 24px}
-.mono{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#8a8a8a}
-header{display:flex;justify-content:space-between;align-items:center;padding:28px 0}
-.lang{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.1em;border:1px solid #333;border-radius:999px;padding:4px 10px;color:#aaa}
-.hero{padding:120px 0 80px}
-h1{font-size:clamp(34px,6vw,60px);font-weight:700;line-height:1.3;letter-spacing:-.02em;margin:20px 0 36px}
-.t{color:#bdbdbd;font-size:16px;max-width:600px;margin-bottom:16px}
-dl.d{border-top:1px solid #333;margin-top:64px}
-dl.d div,dl.l div{display:grid;grid-template-columns:140px 1fr;gap:20px;padding:16px 0;border-bottom:1px solid #222;font-size:15px}
-dl.d dt,dl.l dt{color:#8a8a8a}
-.price{font-size:48px;font-weight:700;letter-spacing:-.02em;margin:56px 0 4px}
-.price small{font-size:14px;font-weight:400;color:#8a8a8a;margin-left:8px}
-.btn{display:inline-block;background:#fff;color:#0a0a0a;font-weight:600;padding:16px 40px;border-radius:999px;margin-top:24px}
-.btn:hover{background:#0057ff;color:#fff}
-.alt{margin-top:16px;font-size:14px;color:#bdbdbd}
-.alt a,.note a{border-bottom:1px solid #777}
-.note{font-size:12px;color:#8a8a8a;margin-top:20px}
-.legal{padding:96px 0 40px}
-.legal h2{font-size:18px;margin:12px 0 20px}
-dl.l div{grid-template-columns:200px 1fr;font-size:13px}
-footer{padding:48px 0 64px;font-size:12px;color:#666}
-footer a{border-bottom:1px solid #444}
-@media (max-width:700px){.hero{padding:72px 0 56px}dl.d div,dl.l div{grid-template-columns:1fr;gap:2px}}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font-family:"Noto Sans JP",sans-serif;font-weight:300;line-height:2;font-size:15px;letter-spacing:.04em}
+a{color:inherit}
+.wrap{max-width:640px;margin:0 auto;padding:0 28px}
+.mono{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--sub)}
+header{padding:28px 0}header .wrap{display:flex;justify-content:space-between;align-items:center}
+header a{text-decoration:none;font-size:13px;letter-spacing:.12em}
+.hero{padding:120px 0 96px}
+h1{font-family:"Noto Serif JP",serif;font-weight:400;font-size:clamp(28px,6vw,40px);line-height:1.7;letter-spacing:.08em;margin:28px 0 36px}
+.lead{color:var(--sub)}
+section{padding:64px 0;border-top:1px solid var(--line)}
+h2{font-family:"Noto Serif JP",serif;font-weight:400;font-size:18px;letter-spacing:.1em;margin-bottom:24px}
+p+p{margin-top:16px}
+dl div{display:grid;grid-template-columns:96px 1fr;gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
+dl div:first-child{border-top:1px solid var(--line)}
+dt{color:var(--sub);font-size:13px}
+ul{list-style:none}li{padding:10px 0;border-bottom:1px solid var(--line)}li:first-child{border-top:1px solid var(--line)}
+.val div{grid-template-columns:150px 1fr}.val dt{color:var(--ink);font-family:"Noto Serif JP",serif;font-size:14px}
+.note{font-size:13px;color:var(--sub);margin-top:20px}
+.price{font-family:"Noto Serif JP",serif;font-size:28px;letter-spacing:.06em}
+.price small{font-size:13px;color:var(--sub);margin-left:8px}
+.btn{display:inline-block;margin-top:32px;padding:16px 36px;border:1px solid var(--ink);text-decoration:none;font-size:14px;letter-spacing:.16em;transition:.2s}
+.btn:hover{background:var(--ink);color:var(--bg)}
+footer{padding:56px 0 72px;border-top:1px solid var(--line);font-size:13px;color:var(--sub)}
+footer a{color:var(--ink)}
+details{margin-top:24px}summary{cursor:pointer;font-size:13px;color:var(--sub)}
+.legal dl{margin-top:16px;font-size:13px}
+.legal dl div{grid-template-columns:120px 1fr}
+@media(max-width:520px){dl div,.legal dl div{grid-template-columns:1fr;gap:2px}}
 </style>
 </head>
 <body>
-<div class="w">
-<header><p class="mono">永江 賢司</p><a class="lang" href="en/">EN</a></header>
+<header><div class="wrap"><a href="./">永江 賢司</a><span><a href="en/" class="mono" style="text-decoration:none;margin-right:18px">EN</a><a href="../" class="mono" style="text-decoration:none">Kenjitech Bio</a></span></div></header>
 <main>
-<section class="hero">
-<p class="mono">Private Conversation</p>
-<h1>事業のこと、<br>人生のこと。<br>横浜駅近くのバーで、<br>肩の力を抜いて<br>話しましょう。</h1>
-<p class="t">ここは答えを教える場ではなく、あなたに深く寄り添う時間です。</p>
-<p class="t">世界一の基準で考え、何度転んでも立ち上がってきた経験から、あなたの次の一手を一緒に見つけます。肩書きや規模は問いません。</p>
-<dl class="d"><div><dt>場所</dt><dd>横浜駅近くのバー（詳細はご予約後にご案内）</dd></div><div><dt>時間</dt><dd>90分</dd></div><div><dt>内容</dt><dd>事業・キャリア・人生のこと</dd></div><div><dt>流れ</dt><dd>お支払い → メールで日程調整 → 当日</dd></div><div><dt>変更</dt><dd>日程の変更は1回まで。キャンセル・返金は不可</dd></div></dl>
-<p class="price">500,000円<small>（税込）</small></p>
-<a class="btn" href="https://buy.stripe.com/14A7sN5BG7Rc6pY2b00Fi03" target="_blank" rel="noopener">カードで申し込む</a>
-<p class="alt">銀行振込・現金をご希望の方は、<a href="mailto:abe9161@gmail.com?subject=%E3%80%90%E5%AF%BE%E8%A9%B1%E3%80%91%E3%81%8A%E7%94%B3%E3%81%97%E8%BE%BC%E3%81%BF%EF%BC%88%E9%8A%80%E8%A1%8C%E6%8C%AF%E8%BE%BC%E3%83%BB%E7%8F%BE%E9%87%91%EF%BC%89">メールでお申し込みください</a>。</p>
-<p class="note">飲食代は含まれません。20歳未満の方はお申し込みいただけません。医療・法律・税務の個別のご判断はお受けしていません。</p>
-</section>
-<section class="legal" id="tokushoho">
-<p class="mono">Legal</p>
-<h2>特定商取引法に基づく表記</h2>
-<dl class="l"><div><dt>販売事業者</dt><dd>永江 賢司</dd></div><div><dt>所在地</dt><dd>請求があった場合、遅滞なく開示します</dd></div><div><dt>電話番号</dt><dd>請求があった場合、遅滞なく開示します</dd></div><div><dt>メールアドレス</dt><dd>abe9161@gmail.com</dd></div><div><dt>販売価格</dt><dd>永江賢司との対話（90分）：500,000円（税込）</dd></div><div><dt>商品代金以外の必要料金</dt><dd>当日の飲食代、会場までの交通費、銀行振込の場合の振込手数料</dd></div><div><dt>支払方法</dt><dd>クレジットカード等（Stripe）、銀行振込、現金</dd></div><div><dt>支払時期</dt><dd>クレジットカード：お申し込み時／銀行振込：日程確定後7日以内（実施日より前）／現金：実施当日、対話の開始前</dd></div><div><dt>役務の提供時期</dt><dd>お支払い後、メールで日程を調整のうえ実施します</dd></div><div><dt>キャンセル・返金</dt><dd>お申し込み後のキャンセル・返金はお受けしておりません。日程の変更は1回まで承ります。当方の都合で実施できない場合は全額を返金します。</dd></div><div><dt>年齢制限</dt><dd>会場がバーのため、20歳未満の方はお申し込みいただけません</dd></div></dl>
-</section>
+<div class="hero"><div class="wrap">
+<p class="mono">Private Session</p>
+<h1>話を、<br>聞きます。</h1>
+<p class="lead">事業や人生の大きな局面にいる方の話を、一対一で聞きます。ご紹介を通じてお受けしています。</p>
+</div></div>
+
+<section><div class="wrap">
+<h2>この時間について</h2>
+<p class="price" style="font-size:20px;line-height:1.9">あなたの人生に徹底的に寄り添い、<br>寄りかかれる場所をつくる時間です。</p>
+<p style="margin-top:20px">答えをお渡しするのではありません。あなたが話し、私が問いを重ね、ご自身の答えにたどり着くまで付き合います。</p>
+<p>社内では話せない迷いや、まだ形になっていない考えからで構いません。</p>
+<p style="margin-top:28px">たとえば、こんなお話です。</p>
+<ul style="margin-top:12px">
+<li>事業を続けるか、売るか、たたむか</li>
+<li>後継ぎ、共同創業者、右腕との関係</li>
+<li>家族と事業のあいだで揺れていること</li>
+<li>成功のあとに、何のために続けるのか</li>
+<li>まだ誰にも言っていない構想や決断</li>
+</ul>
+<p class="note">あなた自身のことを話す時間です。Kenjitech Bio とのお取引や、お仕事のご依頼の場ではありません。</p>
+<p class="note">必要なときに、いつでも戻ってこられます。こちらから次回をおすすめすることはありません。</p>
+</div></section>
+
+<section><div class="wrap">
+<h2>この時間で得られるもの</h2>
+<dl class="val">
+<div><dt>利害のない聞き手</dt><dd>社員にも、家族にも、投資家にも言えないことを、損得の関わらない相手に話せます。</dd></div>
+<div><dt>あなただけの90分</dt><dd>売り込みも、話のすり替えもありません。最初から最後まで、あなたの話です。</dd></div>
+<div><dt>言葉になった考え</dt><dd>頭の中で回り続けていたことが、ご自身の言葉で整理されます。</dd></div>
+<div><dt>次の一手</dt><dd>何を決め、何をするかを、ご自身で選んだ形で持ち帰れます。</dd></div>
+</dl>
+<p class="note">聞き手は、事業で何度も転び、そのたびに立ち上がってきた一人です。</p>
+</div></section>
+
+<section><div class="wrap">
+<h2>秘密について</h2>
+<p>話した内容も、お会いしたこと自体も、外には出しません。</p>
+<p class="note">命に関わる危険がある場合と、法令で求められる場合を除きます。</p>
+</div></section>
+
+<section><div class="wrap">
+<h2>形式</h2>
+<dl>
+<div><dt>形</dt><dd>一対一</dd></div>
+<div><dt>時間</dt><dd>90分</dd></div>
+<div><dt>場所</dt><dd>ご指定の場所、またはこちらでご用意する個室。オンラインも可能です。</dd></div>
+<div><dt>日時</dt><dd>ご都合に合わせます</dd></div>
+</dl>
+</div></section>
+
+<section><div class="wrap">
+<h2>行わないこと</h2>
+<ul>
+<li>投資の勧誘、人の紹介、物の販売</li>
+<li>次回や継続契約のおすすめ</li>
+<li>同意のない録音や記録</li>
+<li>成果のお約束</li>
+<li>医療・法律・税務の個別のご判断</li>
+<li>心の治療（必要な場合は専門家をおすすめします）</li>
+</ul>
+</div></section>
+
+<section><div class="wrap">
+<h2>料金</h2>
+<p class="price">500,000円<small>税込</small></p>
+<p style="margin-top:20px">この料金は、あなたの話を一対一で聞く、90分の時間に対するものです。</p>
+<p><strong style="font-weight:500">永江賢司と会うこと自体に、料金はかかりません。</strong>事業のご相談、Kenjitech Bio とのお取引、ふだんのご連絡やお食事などは、これまでどおりです。</p>
+<p class="note">お支払いは日程が決まってからご案内します（カード・銀行振込）。日程の変更は1回まで承ります。お支払い後の返金はお受けしていません。場所の費用・飲食代は含みません。</p>
+</div></section>
+
+<section><div class="wrap">
+<h2>ご相談</h2>
+<p>ご紹介者のお名前を添えて、メールでご連絡ください。3営業日以内にお返事します。</p>
+<p class="note">事業やお取引のご相談は、<a href="../#contact">Kenjitech Bio のお問い合わせ</a>からどうぞ（無料）。</p>
+<a class="btn" href="mailto:abe9161@gmail.com?subject=%E3%80%90%E5%AF%BE%E8%A9%B1%E3%80%91%E3%81%94%E7%9B%B8%E8%AB%87&amp;body=%E3%81%8A%E5%90%8D%E5%89%8D%EF%BC%9A%0A%E3%81%94%E7%B4%B9%E4%BB%8B%E8%80%85%EF%BC%9A%0A%E3%81%94%E5%B8%8C%E6%9C%9B%E3%81%AE%E6%99%82%E6%9C%9F%E3%83%BB%E5%A0%B4%E6%89%80%EF%BC%9A%0A">メールで相談する</a>
+</div></section>
 </main>
-<footer>永江賢司は、<a href="../">Kenjitech Bio</a> の創業者です。</footer>
-</div>
+
+<footer><div class="wrap">
+<p>永江 賢司 — <a href="../">Kenjitech Bio</a> 創業者</p>
+<details class="legal"><summary>特定商取引法に基づく表記</summary>
+<dl>
+<div><dt>販売事業者</dt><dd>永江 賢司</dd></div>
+<div><dt>所在地</dt><dd>請求があった場合、遅滞なく開示します</dd></div>
+<div><dt>電話番号</dt><dd>請求があった場合、遅滞なく開示します</dd></div>
+<div><dt>メールアドレス</dt><dd>abe9161@gmail.com</dd></div>
+<div><dt>販売価格</dt><dd>永江賢司との対話（90分）：500,000円（税込）</dd></div>
+<div><dt>商品代金以外の必要料金</dt><dd>場所の費用・飲食代、交通費、銀行振込の場合の振込手数料</dd></div>
+<div><dt>支払方法</dt><dd>クレジットカード等（Stripe）、銀行振込</dd></div>
+<div><dt>支払時期</dt><dd>日程確定後7日以内、かつ実施日より前</dd></div>
+<div><dt>役務の提供時期</dt><dd>お支払いの確認後、確定した日時に実施します</dd></div>
+<div><dt>キャンセル・返金</dt><dd>お支払い後のキャンセル・返金はお受けしていません。日程の変更は1回まで承ります。当方の都合で実施できない場合は全額を返金します。</dd></div>
+</dl>
+</details>
+</div></footer>
 </body>
 </html>
