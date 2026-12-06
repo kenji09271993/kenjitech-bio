@@ -44,6 +44,11 @@ details{margin-top:24px}summary{cursor:pointer;font-size:13px;color:var(--sub)}
 @media(max-width:520px){.val div{grid-template-columns:1fr;gap:2px}}
 @media(min-width:700px){.offer{grid-template-columns:1fr 1fr}}
 </style>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LEBVDZ10NM"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-LEBVDZ10NM');
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href')||'';
+if(h.indexOf('mailto:')===0){gtag('event','generate_lead',{method:'email',link_url:h.split('?')[0],link_text:(a.textContent||'').trim().slice(0,80)});}
+else if(h.indexOf('buy.stripe.com')>-1||h.indexOf('checkout.stripe.com')>-1){gtag('event','begin_checkout',{link_url:h,link_text:(a.textContent||'').trim().slice(0,80)});}},true);</script>
 </head>
 <body>
 <header><div class="wrap"><a href="./">永江 賢司</a><span><a href="en/" class="mono" style="text-decoration:none;margin-right:18px">EN</a><a href="../" class="mono" style="text-decoration:none">Kenjitech Bio</a></span></div></header>
