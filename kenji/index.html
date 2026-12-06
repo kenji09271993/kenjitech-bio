@@ -43,8 +43,14 @@ details{margin-top:24px}summary{cursor:pointer;font-size:13px;color:var(--sub)}
 .offer{display:grid;gap:20px;margin-top:8px}.card{border:1px solid var(--line);padding:28px 24px;background:#fff}.card h3{font-family:"Noto Serif JP",serif;font-weight:400;font-size:18px;letter-spacing:.08em}.card .for{font-size:12px;color:var(--sub);margin:4px 0 16px}.card .price{font-size:22px;margin:16px 0 4px}
 @media(max-width:520px){.val div{grid-template-columns:1fr;gap:2px}}
 @media(min-width:700px){.offer{grid-template-columns:1fr 1fr}}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.skip{position:absolute;left:-9999px}.skip:focus{left:16px;top:16px;z-index:9;background:var(--bg);padding:8px 12px;border:1px solid var(--ink)}
+header a{padding:8px 0}
+@media(prefers-reduced-motion:reduce){.btn{transition:none}}
 </style>
 <meta name="robots" content="noindex">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#faf9f7">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%226%22 fill=%22%23fff%22/%3E%3Ctext x=%2216%22 y=%2223%22 font-family=%22Inter,Arial%22 font-weight=%22700%22 font-size=%2220%22 text-anchor=%22middle%22 fill=%22%230a0a0a%22%3EK%3C/text%3E%3C/svg%3E">
 <meta property="og:type" content="website">
 <meta property="og:title" content="話を、聞きます。— 永江賢司">
@@ -58,8 +64,9 @@ if(h.indexOf('mailto:')===0){gtag('event','generate_lead',{method:'email',link_u
 else if(h.indexOf('buy.stripe.com')>-1||h.indexOf('checkout.stripe.com')>-1){gtag('event','begin_checkout',{link_url:h,link_text:(a.textContent||'').trim().slice(0,80)});}},true);</script>
 </head>
 <body>
-<header><div class="wrap"><a href="./">永江 賢司</a><span><a href="en/" class="mono" style="text-decoration:none;margin-right:18px">EN</a><a href="../" class="mono" style="text-decoration:none">Kenjitech Bio</a></span></div></header>
-<main>
+<a class="skip" href="#main">本文へ移動</a>
+<header><div class="wrap"><a href="./">永江 賢司</a><span><a href="en/" class="mono" lang="en" aria-label="English" style="text-decoration:none;margin-right:18px">EN</a><a href="../" class="mono" style="text-decoration:none">Kenjitech Bio</a></span></div></header>
+<main id="main">
 <div class="hero"><div class="wrap"><p class="mono">Private</p><h1>話を、<br>聞きます。</h1><p class="lead">事業や人生の大きな局面にいる方の話を、一対一で聞きます。ご紹介を通じてお受けしています。</p></div></div>
 <section><div class="wrap"><h2>この関係について</h2>
 <p class="price" style="font-size:20px;line-height:1.9">あなたの人生に深く寄り添い、<br>寄りかかれる場所をつくります。</p>
