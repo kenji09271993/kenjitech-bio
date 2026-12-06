@@ -591,19 +591,6 @@ else if(h.indexOf('buy.stripe.com')>-1||h.indexOf('checkout.stripe.com')>-1){gta
   </div>
 </article>
 
-<article data-view="expression-policy" class="doc" hidden>
-  <div class="wrap">
-    <p class="mono"><a href="#top">← トップへ戻る</a></p>
-    <h1>表現に関する方針</h1>
-    <p class="draft">制定 2026年11月</p>
-    <h2>01 事実と仮説を分けます</h2><p>「分かっていること」「仮説」「これから検証すること」を分けて書きます。仮説を事実のように書きません。</p>
-    <h2>02 数字には出典を付けます</h2><p>統計や研究結果を引用するときは、出典を明記します。出典を確認できない数字は掲載しません。</p>
-    <h2>03 効果・効能をうたいません</h2><p>本サイトは企業情報の提供を目的としており、特定の製品の効果・効能を保証または示唆するものではありません。製品に関する表示は、医薬品医療機器等法、景品表示法、健康増進法などの関係法令に従います。</p>
-    <h2>04 将来に関する記述</h2><p>目標や計画は、現時点での当社の考えであり、その実現を約束するものではありません。また本サイトは、有価証券の取得の勧誘を目的とするものではありません。</p>
-    <h2>05 公開していない情報</h2><p>知的財産の保護を終えていない研究内容は、公開しません。保護後、公開できる範囲から順に掲載します。</p>
-    <h2>06 訂正</h2><p>掲載内容に誤りが見つかった場合は、訂正した日付と内容を残して修正します。</p>
-  </div>
-</article>
 <article data-view="tokushoho" class="doc" hidden>
   <div class="wrap">
     <p class="mono"><a href="#top">← トップへ戻る</a></p>
@@ -630,7 +617,7 @@ else if(h.indexOf('buy.stripe.com')>-1||h.indexOf('checkout.stripe.com')>-1){gta
       <a href="#top" class="logo"><b>Kenjitech</b><span> Bio</span></a>
       <p>© 2026 Kenjitech Bio. 本サイトには構想段階の内容を含みます。記載の内容は事業の方向性を示すものであり、投資の勧誘や科学的有効性の保証を目的とするものではありません。</p>
     </div>
-    <nav aria-label="フッター"><a href="#privacy">プライバシーポリシー</a><a href="#tokushoho">特定商取引法に基づく表記</a><a href="#expression-policy">表現に関する方針</a><a href="#contact">お問い合わせ</a></nav>
+    <nav aria-label="フッター"><a href="#privacy">プライバシーポリシー</a><a href="#tokushoho">特定商取引法に基づく表記</a><a href="#contact">お問い合わせ</a></nav>
   </div>
 </footer>
 
@@ -647,7 +634,7 @@ mb.onclick=()=>setMenu(!menu.classList.contains('open'));
 menu.querySelectorAll('a').forEach(a=>a.onclick=()=>setMenu(false));
 
 const views=document.querySelectorAll('[data-view]');
-function route(){const h=location.hash.slice(1);const doc=['privacy','expression-policy','tokushoho'].includes(h)?h:'home';
+function route(){const h=location.hash.slice(1);const doc=['privacy','tokushoho'].includes(h)?h:'home';
   views.forEach(v=>v.hidden=v.dataset.view!==doc);if(doc!=='home')scrollTo(0,0);}
 addEventListener('hashchange',route);route();
 

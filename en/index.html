@@ -584,19 +584,6 @@ else if(h.indexOf('buy.stripe.com')>-1||h.indexOf('checkout.stripe.com')>-1){gta
   </div>
 </article>
 
-<article data-view="expression-policy" class="doc" hidden>
-  <div class="wrap">
-    <p class="mono"><a href="#top">← Back to top</a></p>
-    <h1>Expression Policy</h1>
-    <p class="draft">Established November 2026</p>
-    <h2>01 We separate facts from hypotheses</h2><p>We clearly separate what is known, what is hypothesis, and what is yet to be verified. We never present a hypothesis as fact.</p>
-    <h2>02 We cite our numbers</h2><p>When citing statistics or research results, we state the source. We do not publish numbers whose source we cannot confirm.</p>
-    <h2>03 We make no efficacy claims</h2><p>This website provides corporate information and does not guarantee or imply the efficacy of any product. Product claims comply with applicable laws and regulations.</p>
-    <h2>04 Forward-looking statements</h2><p>Goals and plans reflect our current thinking and are not promises of realization. This website is not a solicitation to acquire securities.</p>
-    <h2>05 Information we do not publish</h2><p>We do not publish research whose intellectual property has not yet been protected. We publish what we can, once protection is in place.</p>
-    <h2>06 Corrections</h2><p>If we find an error, we correct it and keep a record of the date and content of the correction.</p>
-  </div>
-</article>
 <article data-view="tokushoho" class="doc" hidden>
   <div class="wrap">
     <p class="mono"><a href="#top">← Back to top</a></p>
@@ -622,7 +609,7 @@ else if(h.indexOf('buy.stripe.com')>-1||h.indexOf('checkout.stripe.com')>-1){gta
       <a href="#top" class="logo"><b>Kenjitech</b><span> Bio</span></a>
       <p>© 2026 Kenjitech Bio. This site includes concepts at an early stage. It describes the direction of our business and is not a solicitation of investment or a guarantee of scientific efficacy.</p>
     </div>
-    <nav aria-label="Footer"><a href="#privacy">Privacy Policy</a><a href="#tokushoho">Legal Notice</a><a href="#expression-policy">Expression Policy</a><a href="#contact">Contact</a></nav>
+    <nav aria-label="Footer"><a href="#privacy">Privacy Policy</a><a href="#tokushoho">Legal Notice</a><a href="#contact">Contact</a></nav>
   </div>
 </footer>
 
@@ -639,7 +626,7 @@ mb.onclick=()=>setMenu(!menu.classList.contains('open'));
 menu.querySelectorAll('a').forEach(a=>a.onclick=()=>setMenu(false));
 
 const views=document.querySelectorAll('[data-view]');
-function route(){const h=location.hash.slice(1);const doc=['privacy','expression-policy','tokushoho'].includes(h)?h:'home';
+function route(){const h=location.hash.slice(1);const doc=['privacy','tokushoho'].includes(h)?h:'home';
   views.forEach(v=>v.hidden=v.dataset.view!==doc);if(doc!=='home')scrollTo(0,0);}
 addEventListener('hashchange',route);route();
 
