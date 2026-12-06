@@ -1,6 +1,14 @@
 # Kenjitech Bio — Website
 
-kenjitech.bio の公式サイト（1ページ・静的HTML）。
+kenjitech.bio の公式サイト（静的HTML）。
+
+## 構成
+
+- `index.html` / `en/index.html`：トップ（日本語・英語）。プライバシーポリシーと特定商取引法に基づく表記は同じファイル内（`#privacy` / `#tokushoho`）
+- `recruit/index.html`：採用情報
+- `kenji/` / `kenji/en/`：個人顧問（検索に載せない設定。スタイルはページ内）
+- `404.html`
+- `assets/site.css` / `assets/site.js`：トップ・採用・404 の共通スタイルとスクリプト。変更したら、各HTMLの `?v=` の日付も変える
 
 ## GitHub Pages で公開する手順
 
@@ -24,4 +32,4 @@ kenjitech.bio の公式サイト（1ページ・静的HTML）。
 
 ## 更新方法
 
-`index.html` を編集して `main` に push すると自動で反映される。
+HTML を編集して `main` に push すると自動で反映される。
