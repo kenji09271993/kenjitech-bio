@@ -303,3 +303,30 @@ main:has(.doc:target)>.home{display:none}
   .jb dl div{grid-template-columns:minmax(0,1fr)}
   .doc{padding:56px 0}
 }
+
+/* 99.9 バナー */
+.nn{background:#0C0C0B;color:#F2F0EA}
+.nn-in{display:grid;grid-template-columns:auto 1fr auto;grid-template-areas:"mark body go" "bar bar bar";column-gap:56px;row-gap:36px;align-items:center;padding-top:64px;padding-bottom:52px}
+.nn-mark{grid-area:mark;display:flex;flex-direction:column;line-height:1}
+.nn-num{font-family:Oswald,var(--sans);font-weight:600;font-size:112px;letter-spacing:-.02em;line-height:.9}
+.nn-name{font-family:Oswald,var(--sans);font-weight:600;font-size:15px;letter-spacing:.42em;margin-top:14px;color:#A8A49B}
+.nn-body{grid-area:body}
+.nn-label{display:flex;align-items:center;gap:12px;font-size:13px;letter-spacing:.06em;color:#A8A49B}
+.nn-new{font-family:Oswald,var(--sans);font-weight:600;font-size:12px;letter-spacing:.14em;color:#0C0C0B;background:#FF5B1F;padding:2px 9px;line-height:1.5}
+.nn-copy{font-size:clamp(22px,2.6vw,30px);font-weight:700;line-height:1.5;margin-top:14px;letter-spacing:.01em}
+.nn-desc{font-size:15px;color:#C9C5BC;margin-top:10px}
+.nn-go{grid-area:go;display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:15px;color:#0C0C0B;background:#FF5B1F;padding:14px 26px;border-radius:999px;white-space:nowrap;transition:background .2s}
+.nn-go i{font-style:normal;transition:transform .2s}
+.nn-in:hover .nn-go{background:#F2F0EA}
+.nn-in:hover .nn-go i{transform:translate(2px,-2px)}
+.nn-bar{grid-area:bar;display:flex;align-items:center;gap:14px;font-family:Oswald,var(--sans);font-weight:600;font-size:12px;letter-spacing:.12em;color:#8F8B82}
+.nn-bar b{flex:1;height:2px;background:linear-gradient(90deg,#2A2926 0,#2A2926 calc(100% - 14px),#FF5B1F calc(100% - 14px))}
+.nn-bar span:last-child{color:#FF5B1F}
+.nn-in:focus-visible{outline-color:#FF5B1F;outline-offset:-6px}
+.prog-link a{display:inline-flex;align-items:center;gap:8px;color:#F2F0EA;background:#0C0C0B;padding:9px 18px;border-radius:999px;font-size:14px;transition:background .2s}
+.prog-link a:hover{background:#FF5B1F;color:#0C0C0B}
+@media (max-width:860px){
+  .nn-in{grid-template-columns:1fr;grid-template-areas:"mark" "body" "go" "bar";row-gap:24px;padding-top:48px;padding-bottom:40px}
+  .nn-num{font-size:84px}
+  .nn-go{justify-self:start}
+}
