@@ -75,7 +75,7 @@ br.sp{display:none}
 .sec.tint{background:var(--tint)}
 
 /* 約束 */
-.vows{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:0 40px}
+.vows{grid-column:1/-1;list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:0 40px}
 .vows li{border-top:1px solid var(--ink);padding-top:18px;font-size:15px}
 .vows b{display:block;font-size:17px;margin-bottom:6px}
 
