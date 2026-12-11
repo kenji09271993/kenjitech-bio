@@ -34,7 +34,7 @@
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href')||'';
 if(h.indexOf('mailto:')===0){gtag('event','generate_lead',{method:'email',link_url:h.split('?')[0],link_text:(a.textContent||'').trim().slice(0,80)});}
 else if(h.indexOf('buy.stripe.com')>-1||h.indexOf('checkout.stripe.com')>-1){gtag('event','begin_checkout',{link_url:h,link_text:(a.textContent||'').trim().slice(0,80)});}},true);</script>
-<script defer src="assets/site.js?v=20261207"></script>
+<script defer src="assets/site.js?v=20261211a"></script>
 </head>
 <body>
 <a class="skip" href="#main">本文へ移動</a>
@@ -378,6 +378,21 @@ else if(h.indexOf('buy.stripe.com')>-1||h.indexOf('checkout.stripe.com')>-1){gta
   </div>
 </article>
 
+<article id="security" class="doc">
+  <div class="wrap">
+    <p class="label"><a class="u" href="#top">← トップへ戻る</a></p>
+    <h1 tabindex="-1">情報セキュリティ基本方針</h1>
+    <p class="draft">制定 2026年12月11日</p>
+    <p>Kenjitech Bio（以下「当社」）は、取引先からお預かりした情報と、医療機関・応募者・研究の協力者の個人情報を守ることを、事業を続けるための前提と考え、次のとおり取り組みます。</p>
+    <h2>01 代表者の責任</h2><p>代表者が、情報セキュリティの取り組みに責任を持ち、必要な手当てを続けます。</p>
+    <h2>02 体制と決まり</h2><p>情報を扱う人と範囲を必要な分だけに絞り、扱い方の決まりを文書にして守ります。業務を委託する相手とは、秘密保持と個人情報の取扱いについて書面で約束します。</p>
+    <h2>03 働く人の取り組み</h2><p>当社の仕事に関わる全員が、情報を扱う決まりを理解し、守ります。</p>
+    <h2>04 法令と契約を守る</h2><p>個人情報の保護に関する法律、そのほかの法令、取引先との契約を守ります。</p>
+    <h2>05 事故への対応</h2><p>情報の漏えいなどの事故が起きたとき、または起きたおそれがあるときは、すぐに事実を確かめ、関係する方へ知らせ、同じことが起きないように直します。</p>
+    <p>Kenjitech Bio 代表 永江 賢司</p>
+  </div>
+</article>
+
 </main>
 
 <footer class="site-foot">
@@ -386,7 +401,7 @@ else if(h.indexOf('buy.stripe.com')>-1||h.indexOf('checkout.stripe.com')>-1){gta
       <a href="#top" class="logo"><b>Kenjitech</b><span> Bio</span></a>
       <p>© 2026 Kenjitech Bio. 本サイトには構想段階の内容を含みます。記載の内容は事業の方向性を示すものであり、投資の勧誘や科学的有効性の保証を目的とするものではありません。</p>
     </div>
-    <nav aria-label="フッター"><a href="#privacy">プライバシーポリシー</a><a href="#tokushoho">特定商取引法に基づく表記</a><a href="recruit/">採用情報</a><a href="#contact">お問い合わせ</a></nav>
+    <nav aria-label="フッター"><a href="#privacy">プライバシーポリシー</a><a href="#tokushoho">特定商取引法に基づく表記</a><a href="#security">情報セキュリティ基本方針</a><a href="recruit/">採用情報</a><a href="#contact">お問い合わせ</a></nav>
   </div>
 </footer>
 

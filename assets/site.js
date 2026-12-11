@@ -14,7 +14,7 @@
   }
 
   // 文書（#privacy / #tokushoho）を開いたら先頭へ移り、見出しにフォーカスを置く
-  var route=function(){var h=location.hash.slice(1);if(h!=='privacy'&&h!=='tokushoho')return;var el=d.getElementById(h);if(!el)return;scrollTo({top:0,behavior:'instant'});var h1=$('h1',el);if(h1)h1.focus({preventScroll:true})};
+  var route=function(){var h=location.hash.slice(1);if(h!=='privacy'&&h!=='tokushoho'&&h!=='security')return;var el=d.getElementById(h);if(!el)return;scrollTo({top:0,behavior:'instant'});var h1=$('h1',el);if(h1)h1.focus({preventScroll:true})};
   addEventListener('hashchange',route);route();
 
   // お問い合わせフォーム（入力内容を入れたメールを、メールアプリで開く）
