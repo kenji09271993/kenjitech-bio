@@ -30,6 +30,67 @@
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href')||'';
 if(h.indexOf('mailto:')===0){gtag('event','generate_lead',{method:'email',link_url:h.split('?')[0],link_text:(a.textContent||'').trim().slice(0,80)});}
 else if(h.indexOf('buy.stripe.com')>-1||h.indexOf('checkout.stripe.com')>-1){gtag('event','begin_checkout',{link_url:h,link_text:(a.textContent||'').trim().slice(0,80)});}},true);</script>
+<style>
+.kbm-note{color:var(--sub);font-size:14px;max-width:40em;margin:-8px 0 32px}
+.kbm{--rg:32px;font-size:13px;line-height:1.55}
+.kbm-c{position:relative;z-index:1;background:#fff;border:1px solid var(--ink);border-radius:4px;padding:12px 14px;display:flex;flex-direction:column;justify-content:center;gap:2px;min-width:0}
+.kbm-c b{font-size:15px;line-height:1.45}
+.kbm-n{font-size:11px;font-weight:700;letter-spacing:.08em;color:var(--accent)}
+.kbm-d{color:var(--sub)}
+.kbm-top{background:var(--ink);color:#fff}
+.kbm-top .kbm-n{color:#9dbdff}
+.kbm-top .kbm-d{color:#d4d4d4}
+.kbm-tag{font-size:11px;font-weight:700;letter-spacing:.08em;color:var(--sub);margin:0;position:relative;z-index:1}
+.kbm-tin{color:var(--accent)}
+.kbm-conn{position:relative;z-index:1;display:flex;flex-direction:column;justify-content:center;gap:5px;padding:0 6px;text-align:center;font-size:12px;line-height:1.35;color:var(--accent)}
+.kbm-a{display:block;height:2px;background:var(--ink);position:relative;margin:3px 0}
+.kbm-a::after{content:"";position:absolute;top:-4px;border-top:5px solid transparent;border-bottom:5px solid transparent}
+.kbm-ar::after{right:-1px;border-left:8px solid var(--ink)}
+.kbm-al::after{left:-1px;border-right:8px solid var(--ink)}
+.kbm-blue .kbm-a{background:var(--accent)}
+.kbm-blue .kbm-ar::after{border-left-color:var(--accent)}
+.kbm-blue .kbm-al::after{border-right-color:var(--accent)}
+.kbm-v{position:absolute;left:50%;bottom:100%;width:2px;height:var(--rg);margin:0 0 1px -1px;background:var(--accent)}
+.kbm-v::after{content:"";position:absolute;left:-4px;bottom:0;border-left:5px solid transparent;border-right:5px solid transparent;border-top:8px solid var(--accent)}
+.kbm-v span{position:absolute;left:10px;top:50%;transform:translateY(-50%);font-size:12px;font-style:normal;color:var(--accent);white-space:nowrap}
+.kbm-flow{display:none}
+@media (min-width:981px){
+.kbm{display:grid;grid-template-columns:minmax(0,1fr) 112px minmax(0,1fr) 88px minmax(0,1fr) 112px minmax(0,1fr);row-gap:var(--rg);padding:16px 0 20px}
+.kbm-r{display:contents}
+.kbm-box{grid-column:3/6;grid-row:1/7;margin:-16px -12px -20px;border:2px dashed var(--accent);border-radius:8px;background:rgba(0,87,255,.04)}
+.kbm-tin{grid-column:3/6;grid-row:1;margin-bottom:-20px}
+.kbm-top{grid-column:3/6;grid-row:2}
+.kbm-tl{grid-column:1;grid-row:2;align-self:end}
+.kbm-tr{grid-column:7;grid-row:2;align-self:end}
+.kbm-l>.kbm-ext{grid-column:1}
+.kbm-l>.kbm-conn{grid-column:2}
+.kbm-l>.kbm-dept{grid-column:3}
+.kbm-rt>.kbm-dept{grid-column:5}
+.kbm-rt>.kbm-conn{grid-column:6}
+.kbm-rt>.kbm-ext{grid-column:7}
+.kbm-mid{grid-column:4;grid-row:5}
+.kbm-l>.kbm-conn span{padding-right:16px}
+.kbm-rt>.kbm-conn span{padding-left:16px}
+.kbm .r1>*{grid-row:3}
+.kbm .r2>*{grid-row:4}
+.kbm .r3>*{grid-row:5}
+.kbm .r4>*{grid-row:6}
+}
+@media (max-width:980px){
+.kbm{--rg:28px}
+.kbm-box,.kbm-mid{display:none}
+.kbm-r{display:grid;grid-template-columns:minmax(0,1fr) 76px minmax(0,1fr);margin-top:var(--rg)}
+.kbm-tag{margin-top:36px}
+.kbm-tin{margin-top:0}
+.kbm-top,.kbm-tag+.kbm-r{margin-top:10px}
+.kbm-c{padding:10px}
+.kbm-c b{font-size:14px}
+.kbm-d{font-size:12px}
+.kbm-dept{border:1.5px dashed var(--accent);background:#eef4ff}
+.kbm-conn{font-size:11px;padding:0 4px}
+.kbm-flow{display:block;margin-top:28px;font-size:13px;color:var(--sub)}
+}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">本文へ移動</a>
@@ -198,6 +259,26 @@ else if(h.indexOf('buy.stripe.com')>-1||h.indexOf('checkout.stripe.com')>-1){gta
 <p class="flow-note">メールでの応募は <a href="mailto:contact@kenjitech.bio?subject=%E3%80%90%E5%BF%9C%E5%8B%9F%E3%80%91KB-E01%20%E4%BC%9A%E8%AD%B0%E9%80%9A%E8%A8%B3%EF%BC%88%E5%8C%BB%E7%99%82%E3%83%BB%E3%83%90%E3%82%A4%E3%82%AA%EF%BC%8F%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E3%83%BB1%E5%9B%9E%E3%81%8B%E3%82%89%EF%BC%89">contact@kenjitech.bio</a> へ。</p>
 </div></details>
 <p class="flow-note" id="tn">競技者向けの飲料ブランド 99.9（Three Nines）の募集（経営、営業、マーケティング、商品・品質、研究・科学、デザイン、通訳の24件）は <a href="999/">99.9 の募集ページ</a> へ。</p>
+</div></section>
+<section class="rs tint" id="map"><div class="wrap"><h2>会社の全体図</h2>
+<p class="kbm-note">外の誰と、社内のどの役割が、何をやり取りしているか。矢印は渡すものの向き、青い点線の枠が社内です。</p>
+<div class="kbm">
+<div class="kbm-box" aria-hidden="true"></div>
+<p class="kbm-tag kbm-tin">社内 ／ 9つの役割</p>
+<div class="kbm-c kbm-top"><span class="kbm-n">共通 ／ 創業者</span><b>経営</b><span class="kbm-d">基準を決め、順番を決め、承認する。</span></div>
+<p class="kbm-tag kbm-tl">社外 ／ 支えてくれる相手</p>
+<div class="kbm-r kbm-l r1"><div class="kbm-c kbm-ext"><span class="kbm-n">01</span><b>投資家・金融機関</b><span class="kbm-d">出資と融資で、研究と発売までの時間を支える。</span></div><div class="kbm-conn" role="img" aria-label="投資家・金融機関から財務・資本へ資金。財務・資本から投資家・金融機関へ報告。"><span>資金</span><i class="kbm-a kbm-ar"></i><i class="kbm-a kbm-al"></i><span>報告</span></div><div class="kbm-c kbm-dept"><span class="kbm-n">共通</span><b>財務・資本</b><span class="kbm-d">会社を止めない資金と、資本の形をつくる。</span></div></div>
+<div class="kbm-r kbm-l r2"><div class="kbm-c kbm-ext"><span class="kbm-n">02</span><b>大学・研究機関</b><span class="kbm-d">共同研究で、製品の根拠を確かめる。</span></div><div class="kbm-conn" role="img" aria-label="大学・研究機関から研究・知財へ試験と知見。研究・知財から大学・研究機関へ課題と研究費。"><span>試験と知見</span><i class="kbm-a kbm-ar"></i><i class="kbm-a kbm-al"></i><span>課題と研究費</span></div><div class="kbm-c kbm-dept"><span class="kbm-n">99.9</span><b>研究・知財</b><span class="kbm-d">製品を支える証拠と、守れる技術をつくる。</span></div></div>
+<div class="kbm-r kbm-l r3"><div class="kbm-c kbm-ext"><span class="kbm-n">03</span><b>製造の委託先</b><span class="kbm-d">工場は持たない。決めた仕様でつくってもらう。</span></div><div class="kbm-conn" role="img" aria-label="製造の委託先から商品へ製品。商品から製造の委託先へ仕様と発注。"><span>製品</span><i class="kbm-a kbm-ar"></i><i class="kbm-a kbm-al"></i><span>仕様と発注</span></div><div class="kbm-c kbm-dept"><i class="kbm-v" role="img" aria-label="研究・知財から商品へ根拠。"><span>根拠</span></i><span class="kbm-n">99.9</span><b>商品</b><span class="kbm-d">売れる商品を、決めた品質と原価で出す。</span></div></div>
+<div class="kbm-r kbm-l r4"><div class="kbm-c kbm-ext"><span class="kbm-n">04</span><b>専門家</b><span class="kbm-d">弁護士・税理士・社労士・弁理士・司法書士。</span></div><div class="kbm-conn" role="img" aria-label="専門家から経営基盤へ確認と手続き。経営基盤から専門家へ相談と依頼。"><span>確認と手続き</span><i class="kbm-a kbm-ar"></i><i class="kbm-a kbm-al"></i><span>相談と依頼</span></div><div class="kbm-c kbm-dept"><span class="kbm-n">共通</span><b>経営基盤</b><span class="kbm-d">法務・総務・情報。全員が安心して速く動ける。</span></div></div>
+<p class="kbm-tag kbm-tr">社外 ／ 届ける相手</p>
+<div class="kbm-r kbm-rt r1"><div class="kbm-c kbm-dept"><span class="kbm-n">共通</span><b>事業開発</b><span class="kbm-d">提携で、事業を速める。</span></div><div class="kbm-conn" role="img" aria-label="事業開発から提携先へ提携の提案。提携先から事業開発へ技術と販路。"><span>提携の提案</span><i class="kbm-a kbm-ar"></i><i class="kbm-a kbm-al"></i><span>技術と販路</span></div><div class="kbm-c kbm-ext"><span class="kbm-n">05</span><b>提携先（事業会社）</b><span class="kbm-d">共同開発、販売、原料の供給で組む相手。</span></div></div>
+<div class="kbm-r kbm-rt r2"><div class="kbm-c kbm-dept"><span class="kbm-n">医療・ヘルスケア</span><b>営業代行</b><span class="kbm-d">取引先に代わり、医療機関との商談をつくる。</span></div><div class="kbm-conn" role="img" aria-label="営業代行から医療機器・ヘルスケアの会社へ商談の機会。医療機器・ヘルスケアの会社から営業代行へ成果報酬。"><span>商談の機会</span><i class="kbm-a kbm-ar"></i><i class="kbm-a kbm-al"></i><span>成果報酬</span></div><div class="kbm-c kbm-ext"><span class="kbm-n">06</span><b>医療機器・ヘルスケアの会社</b><span class="kbm-d">営業代行の取引先。その先に病院・クリニック。</span></div></div>
+<div class="kbm-r kbm-rt r3"><div class="kbm-c kbm-dept"><span class="kbm-n">99.9</span><b>販売・ブランド</b><span class="kbm-d">売上と、続けて買う人をつくる。</span></div><div class="kbm-conn" role="img" aria-label="販売・ブランドから運動する人・売り場へ99.9。運動する人・売り場から販売・ブランドへ代金と声。"><span>99.9</span><i class="kbm-a kbm-ar"></i><i class="kbm-a kbm-al"></i><span>代金と声</span></div><div class="kbm-c kbm-ext"><span class="kbm-n">07</span><b>運動する人・売り場</b><span class="kbm-d">選手、部活、クラブ、ジム、スポーツ店。</span></div></div>
+<div class="kbm-r kbm-rt r4"><div class="kbm-c kbm-dept"><span class="kbm-n">共通</span><b>人事・採用</b><span class="kbm-d">基準に合う人を迎え、成果まで支える。</span></div><div class="kbm-conn" role="img" aria-label="人事・採用から働く人へ役割と対価。働く人から人事・採用へ応募と成果。"><span>役割と対価</span><i class="kbm-a kbm-ar"></i><i class="kbm-a kbm-al"></i><span>応募と成果</span></div><div class="kbm-c kbm-ext"><span class="kbm-n">08</span><b>働く人</b><span class="kbm-d">募集中の役割は、このページの上に載せています。</span></div></div>
+<div class="kbm-conn kbm-blue kbm-mid" role="img" aria-label="商品から販売・ブランドへ商品。販売・ブランドから商品へお客さまの声。"><span>商品</span><i class="kbm-a kbm-ar"></i><i class="kbm-a kbm-al"></i><span>お客さまの声</span></div>
+<p class="kbm-flow">社内の流れ：研究・知財 → 商品 → 販売・ブランド → お客さまの声 → 商品</p>
+</div>
 </div></section>
 <section class="rs" id="panel"><div class="wrap"><h2>製品の評価や研究に協力する</h2>
 <p class="flow-note">医療・ヘルスケアの製品やサービスの使い心地の評価、インタビュー、アンケート、研究に協力してくださる18歳以上の方に、登録していただけます。医療・介護のお仕事をしている方も、していない方も対象です。登録は参加の申し込みではありません。お願いしたい内容が決まったときにご案内をお送りし、参加するかどうかは、そのつど説明を受けてから決められます。</p>
