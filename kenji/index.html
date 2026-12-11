@@ -58,7 +58,8 @@ header a{padding:8px 0}
 <meta property="og:url" content="https://kenjitech.bio/kenji/">
 <meta property="og:image" content="https://kenjitech.bio/og.png">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-LEBVDZ10NM"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-LEBVDZ10NM');
+<script>try{var q=location.search;if(/[?&]ga=off/.test(q))localStorage.setItem('kb_noga','1');if(/[?&]ga=on/.test(q))localStorage.removeItem('kb_noga');if(localStorage.getItem('kb_noga')==='1')window['ga-disable-G-LEBVDZ10NM']=true;}catch(e){}
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-LEBVDZ10NM');
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href')||'';
 if(h.indexOf('mailto:')===0){gtag('event','generate_lead',{method:'email',link_url:h.split('?')[0],link_text:(a.textContent||'').trim().slice(0,80)});}
 else if(h.indexOf('buy.stripe.com')>-1||h.indexOf('checkout.stripe.com')>-1){gtag('event','begin_checkout',{link_url:h,link_text:(a.textContent||'').trim().slice(0,80)});}},true);</script>

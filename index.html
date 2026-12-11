@@ -30,7 +30,8 @@
 <link rel="stylesheet" href="assets/site.css?v=20261207d">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Kenjitech Bio", "url": "https://kenjitech.bio/", "logo": "https://kenjitech.bio/og.png", "email": "contact@kenjitech.bio", "founder": {"@type": "Person", "name": "永江 賢司", "alternateName": "Kenji Nagae"}, "address": {"@type": "PostalAddress", "postalCode": "220-0012", "addressRegion": "神奈川県", "addressLocality": "横浜市西区", "streetAddress": "みなとみらい4-4-2 横浜ブルーアベニュー12階", "addressCountry": "JP"}}</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-LEBVDZ10NM"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-LEBVDZ10NM');
+<script>try{var q=location.search;if(/[?&]ga=off/.test(q))localStorage.setItem('kb_noga','1');if(/[?&]ga=on/.test(q))localStorage.removeItem('kb_noga');if(localStorage.getItem('kb_noga')==='1')window['ga-disable-G-LEBVDZ10NM']=true;}catch(e){}
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-LEBVDZ10NM');
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href')||'';
 if(h.indexOf('mailto:')===0){gtag('event','generate_lead',{method:'email',link_url:h.split('?')[0],link_text:(a.textContent||'').trim().slice(0,80)});}
 else if(h.indexOf('buy.stripe.com')>-1||h.indexOf('checkout.stripe.com')>-1){gtag('event','begin_checkout',{link_url:h,link_text:(a.textContent||'').trim().slice(0,80)});}},true);</script>
