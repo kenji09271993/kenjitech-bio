@@ -50,6 +50,10 @@ else if(h.indexOf('buy.stripe.com')>-1||h.indexOf('checkout.stripe.com')>-1){gta
 .r0-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}
 .r0-chip{flex:0 0 auto;font:inherit;font-size:13px;padding:7px 14px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--ink);cursor:pointer}
 .r0-chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.r0-int{border:0;padding:0;margin:24px 0 0}
+.r0-int legend{font-size:14px;font-weight:700;margin-bottom:12px;padding:0}
+.r0-int label{display:inline-flex;align-items:center;gap:8px;margin:0 18px 12px 0;font-size:15px;cursor:pointer}
+.r0-int input{width:18px;height:18px;accent-color:var(--ink)}
 .r0-count{font-size:13px;color:var(--sub);margin:14px 0 8px}
 .r0-empty{display:none;padding:28px 0;color:var(--sub)}
 .job summary>div:first-child{min-width:0}
@@ -623,8 +627,9 @@ else if(h.indexOf('buy.stripe.com')>-1||h.indexOf('checkout.stripe.com')>-1){gta
 <p class="flow-note">金額は税込です。幅があるものは、時給と目安の時間から計算した目安です。「登録受付」の仕事は、開始の時期がまだ先です。続けて担う役割は<a href="../recruit/">採用情報</a>に載せています。</p>
 </div></section>
 <section class="rs" id="register"><div class="wrap"><h2>登録する</h2>
-<p class="lead">合う仕事がまだない方も、登録できます。得意な分野と、受けられる時間を教えてください。合う仕事が出たときに、こちらからご案内します。</p>
-<p class="r0-cta"><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSdsQ0lrQd2-SWlBFfpk-ZE1aiz92da72qe1kkDItz80FhdIAw/viewform?usp=pp_url&entry.1526355451=R0-REG" target="_blank" rel="noopener">R0 Works に登録する</a></p>
+<p class="lead">合う仕事がまだない方も、登録できます。関心のある分野を選んで、登録へ進んでください。合う仕事が出たときに、こちらからご案内します。</p>
+<fieldset class="r0-int"><legend>関心のある分野（いくつでも）</legend><label><input type="checkbox" value="医療・バイオ"> 医療・バイオ</label><label><input type="checkbox" value="スポーツ科学・栄養"> スポーツ科学・栄養</label><label><input type="checkbox" value="英語・海外"> 英語・海外</label><label><input type="checkbox" value="設計・解析"> 設計・解析</label><label><input type="checkbox" value="宇宙関連"> 宇宙関連</label></fieldset>
+<p class="r0-cta"><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSdsQ0lrQd2-SWlBFfpk-ZE1aiz92da72qe1kkDItz80FhdIAw/viewform?usp=pp_url&entry.1526355451=R0-REG" id="r0reg" data-base="https://docs.google.com/forms/d/e/1FAIpQLSdsQ0lrQd2-SWlBFfpk-ZE1aiz92da72qe1kkDItz80FhdIAw/viewform?usp=pp_url&entry.1526355451=" target="_blank" rel="noopener">R0 Works に登録する</a></p>
 <p class="flow-note">製品の評価や研究への協力（仕事ではありません）は、<a href="../recruit/#panel">こちら</a>から登録できます。</p>
 </div></section>
 <section class="rs tint" id="flow"><div class="wrap"><h2>仕事までの流れ</h2>
@@ -653,6 +658,7 @@ if(f==="cat"){st.cat=b.dataset.v;[].forEach.call(document.querySelectorAll('.r0-
 else{st[f]=!st[f];b.setAttribute("aria-pressed",st[f]?"true":"false");}run();});
 var q=document.getElementById("q");q.addEventListener("input",function(){st.q=q.value.trim().toLowerCase();run();});
 function hash(){var id=decodeURIComponent(location.hash.slice(1));if(!id)return;var el=document.getElementById(id);if(el&&el.classList.contains("job")){el.hidden=false;el.open=true;el.scrollIntoView();}}
+var rg=document.getElementById("r0reg"),bx=[].slice.call(document.querySelectorAll(".r0-int input"));function reg(){var p=bx.filter(function(x){return x.checked;}).map(function(x){return x.value;});rg.href=rg.dataset.base+encodeURIComponent("R0-REG"+(p.length?"（関心："+p.join("・")+"）":""));}bx.forEach(function(x){x.addEventListener("change",reg);});
 window.addEventListener("hashchange",hash);run();hash();})();
 </script>
 </body>
