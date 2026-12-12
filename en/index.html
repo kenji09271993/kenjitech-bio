@@ -36,6 +36,13 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 if(h.indexOf('mailto:')===0){gtag('event','generate_lead',{method:'email',link_url:h.split('?')[0],link_text:(a.textContent||'').trim().slice(0,80)});}
 else if(h.indexOf('buy.stripe.com')>-1||h.indexOf('checkout.stripe.com')>-1){gtag('event','begin_checkout',{link_url:h,link_text:(a.textContent||'').trim().slice(0,80)});}},true);</script>
 <script defer src="../assets/site.js?v=20261207"></script>
+<style>
+.kb-new{display:block;background:var(--ink);color:#fff;font-size:14px;line-height:1.6;text-decoration:none}
+.kb-new .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px;padding-top:12px;padding-bottom:12px}
+.kb-new b{font-size:11px;letter-spacing:.08em;border:1px solid #fff;border-radius:999px;padding:1px 10px;font-weight:700}
+.kb-new i{font-style:normal;text-decoration:underline;text-underline-offset:4px;white-space:nowrap}
+@media (min-width:800px){.kb-new i{margin-left:auto}}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -60,6 +67,7 @@ else if(h.indexOf('buy.stripe.com')>-1||h.indexOf('checkout.stripe.com')>-1){gta
 </header>
 
 <main id="main">
+<a class="kb-new" href="../r0works/"><span class="wrap"><b>NEW</b><span>Beyond R0 is now live. Its first service, R0 Works, lists specialist work by the single session or task.</span><i>See R0 Works (Japanese) →</i></span></a>
 <div class="home">
 
   <div class="hero" id="top">
@@ -266,6 +274,7 @@ else if(h.indexOf('buy.stripe.com')>-1||h.indexOf('checkout.stripe.com')>-1){gta
     <div class="wrap">
       <div class="sec-h"><h2>News</h2></div>
       <ul class="rows sec-b">
+        <li><span class="label num">2026.12</span><span>Beyond R0 is now live. Its first service, R0 Works, lists specialist work by the single session or task. <a class="u" href="../r0works/">R0 Works (Japanese)</a></span></li>
         <li><span class="label num">2026.12</span><span>The 99.9 (Three Nines) brand page is now live. <a class="u" href="https://999threenines.com" target="_blank" rel="noopener">999threenines.com</a></span></li>
         <li><span class="label num">2026.11</span><span>We released a film about YATA, our in-house design platform.</span></li>
         <li><span class="label num">2026.11</span><span>Medical Commercialization is now open for projects in Japan.</span></li>
