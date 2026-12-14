@@ -12,7 +12,7 @@
 ## ページ
 - [会社サイト](https://kenjitech.bio/)
 - [English](https://kenjitech.bio/en/)
-- [採用（インサイドセールス）](https://kenjitech.bio/recruit/)
+- [採用（営業：インサイドセールス、フィールドセールス。業務委託・アルバイト・長期インターン・正社員）](https://kenjitech.bio/recruit/)
 - [99.9 ブランドページ](https://999threenines.com/)
 
 ## 連絡先
